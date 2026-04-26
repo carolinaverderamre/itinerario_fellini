@@ -1,0 +1,342 @@
+{
+  "itinerari": [
+    {
+      "id": "fellini_palcoscenico",
+      "nome": "La città palcoscenico",
+      "sottotitolo": "Un giorno sul set infinito di Federico Fellini",
+      "personaggio": {
+        "nome": "Federico Fellini",
+        "anni": "1920-1993",
+        "professione": "Regista",
+        "nazionalita": "Italiana",
+        "biografia_breve": "Federico Fellini, vincitore di cinque premi Oscar, è il maestro indiscusso del cinema onirico che ha trasformato Roma nella sua 'città palcoscenico'. Con capolavori come La dolce vita e 8½, ha creato uno stile inconfondibile, fondendo la realtà dei salotti romani con la magia dei set ricostruiti a Cinecittà.",
+        "immagine": "assets/personaggi/respighi.jpg",
+        "opere_correlate": [
+          "La dolce vita (1960)",
+          "8 1/2 (1963)",
+          "I vitelloni (1953)"
+        ]
+      },
+      "tema": "Cinema e Illusione - Roma come set onirico",
+      "categoria": "Cinematografia",
+      "durata_totale_ore": 8.5,
+      "difficolta": "facile",
+      "immagine_copertina": "https://images.unsplash.com/photo-1512100356132-db7f5c42f02e?q=80&w=400&h=200&auto=format&fit=crop",
+      "distanza_totale_km": 2.5,
+      "periodo_consigliato": "Primavera/Autunno (temperature miti)",
+      "stagione_migliore": ["marzo", "aprile", "maggio", "settembre", "ottobre"],
+      "descrizione": "Attraversa Roma come se fossi il protagonista di una pellicola felliniana, esplorando i luoghi che il Maestro trasformò nella sua personale 'città palcoscenico', attraverso una passeggiata lenta e senza fretta. Dalla creatività del mattino nei caffè storici fino al glamour del tramonto, scopri i dettagli che trasformano la vita quotidiana in un set cinematografico a cielo aperto. Un itinerario tranquillo per cogliere l'essenza onirica del cuore di Roma.",
+      "note_logistiche": "L'orario di inizio alle 10:30 permette una partenza rilassata. Indossare scarpe comode per i classici sampietrini romani e portare con sé dell'acqua. È caldamente consigliato prenotare in anticipo il tavolo all'Osteria Margutta per il pranzo.",
+      "accessibilita": "Tutte le tappe sono accessibili a piedi.",
+      "costo_stimato": "Prevedere un budget adeguato (30€) per le consumazioni al tavolo in locali storici come il Caffè Canova e quelli di Via Veneto.",
+      "tappe": [
+        {
+          "numero": 1,
+          "poi_id": "piazza_del_popolo",
+          "orario_consigliato": "10:30",
+          "immagine_url": "piazza_popolo.jpg",
+          "momento_giornata": "mattina",
+          "durata_visita_min": 60,
+          "coordinate": [41.9105, 12.4770],
+          "nome": "Piazza del popolo, Caffè Canova",
+          "descrizione_breve": "Piazza del Popolo è un inesauribile teatro a cielo aperto, animato dalla vivace 'fauna romana'. Al suo interno, lo storico Caffè Canova rappresenta da decenni un iconico crocevia culturale e un salotto d'incontro per artisti e intellettuali.",
+          "indicazioni_arrivo": "Metro A Flaminio , oppure Bus 119 o Bus 590.",
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Tema principale - Il risveglio della memoria",
+              "brano_completo": "Amarcord",
+              "compositore": "Nino Rota",
+              "durata_sec": 124,
+              "tonalita": "Fa maggiore",
+              "organico": "Orchestra da camera con fisarmonica, legni, archi e chitarra",
+              "anno_composizione": 1973,
+              "descrizione_musicale": "Il brano si apre con una melodia dolce, sognante e sottilmente malinconica, guidata dal calore della fisarmonica e dai fiati. Le note evocano un senso di nostalgia e leggerezza, un incedere lento ma ritmato che si sposa alla perfezione con il pigro risveglio della città e la magia dei pensieri mattutini.",
+              "spotify_url": "http://googleusercontent.com/spotify.com/rota-amarcord",
+              "youtube_url": "https://www.youtube.com/watch?v=f_iK1dSJul8&list=RDf_iK1dSJul8&start_radio=1",
+              "note_ascolto": "Ascoltare seduti al tavolino, sorseggiando il caffè al Canova e osservando la piazza che prende lentamente vita, lasciando vagare l'immaginazione sui volti dei passanti."
+            },
+            "letteratura": {
+              "citazione": "Per me Roma è una specie di appartamento smisurato. Ci si passeggia come a casa propria: ecco il corridoio, il salotto, la camera da letto. E Piazza del Popolo è l'anticamera.",
+              "autore": "Federico Fellini",
+              "opera": "Fare un film",
+              "anno": 1980,
+              "contesto": "Fellini descrive il suo legame viscerale e intimo con la Capitale. La città non è vista come una metropoli distante, ma come un'estensione confortevole della propria casa, dove la piazza diventa il palcoscenico ideale per accogliere il mondo intero."
+            },
+            "atmosfera": {
+              "momento": "mattina",
+              "luce": "limpida e brillante, con il sole primaverile che inizia a inondare gradualmente la piazza",
+              "suoni_ambiente": [
+                "tintinnio ritmico di tazzine da caffè e cucchiaini",
+                "brusio vivace delle conversazioni ai tavolini",
+                "eco dei passi e voci della 'fauna romana' sui sampietrini"
+              ],
+              "temperatura_stimata": "20-22°C",
+              "affollamento": "moderato/alto (incrocio di romani e turisti)",
+              "consiglio_fotografico": "Sfruttare la luce naturale per catturare i dettagli dei tavolini storici o i giochi d'ombra sotto i tendoni del locale. Ottimo momento per la 'street photography', immortalando i passanti rubando scatti spontanei in puro stile felliniano.",
+              "emozione_target": "Ispirazione, curiosità, vitalità"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "Neoclassico (con elementi Barocchi e Rinascimentali)",
+              "architetti": ["Giuseppe Valadier", "Carlo Rainaldi", "Gian Lorenzo Bernini", "Carlo Fontana", "Domenico Fontana"],
+              "anno_costruzione": "1811-1822",
+              "committente": "Papa Pio VII",
+              "descrizione": "Una vasta e scenografica piazza progettata come grandioso ingresso monumentale a Roma per chi proveniva da nord. Caratterizzata da due emicicli perfetti, l'antico obelisco egizio al centro e le inconfondibili Chiese Gemelle che fanno da quinta teatrale al tridente viario."
+            }
+          },
+          "storia": "Anticamente attraversata dalla via Flaminia, la piazza deve il suo nome, secondo la tradizione, a un boschetto di pioppi (in latino 'populus') o alla vicina basilica di Santa Maria del Popolo, eretta a spese dei cittadini. Per secoli è stata il primo crocevia romano per pellegrini e sovrani, oltre che macabro teatro di esecuzioni pubbliche, per poi trasformarsi radicalmente nel Novecento diventando il salotto mondano e intellettuale dei protagonisti della Dolce Vita.",
+          "curiosita": "Tra i tavolini della piazza esisteva una vera e propria 'geografia intellettuale' negli anni della Dolce Vita: Federico Fellini e i suoi collaboratori eleggevano a loro quartier generale il Caffè Canova, mentre artisti e letterati come Pier Paolo Pasolini e Italo Calvino preferivano sedersi al Caffè Rosati.",
+          "metadata": {
+            "accessibilita": "Spazio pubblico pedonale (ingresso gratuito, totalmente accessibile)",
+            "orari_standard": "Piazza aperta 24h; Caffè Canova aperto tutti i giorni indicativamente dalle 08:00 alle 23:30",
+            "servizi": ["stazione metro Flaminio", "posteggio taxi", "caffetterie storiche", "fontanelle pubbliche"]
+          }
+        },
+        {
+          "numero": 2,
+          "poi_id": "margutta_osteria",
+          "orario_consigliato": "12:00",
+          "immagine_url": "osteria_margutta.jpg",
+          "momento_giornata": "pranzo",
+          "durata_visita_min": 150,
+          "coordinate": [41.9086, 12.4796],
+          "nome": "Via Margutta, Osteria della Margutta",
+          "descrizione_breve": "Via Margutta, la celebre 'via degli artisti', custodisce al civico 110 la storica dimora di Fellini e Masina. Pranzare nei suoi locali storici permette di rivivere appieno la vera atmosfera bohémien della 'Dolce Vita'.",
+          "indicazioni_arrivo": "Da Piazza del Popolo (Caffè Canova): una brevissima e piacevole passeggiata a piedi imboccando Via del Babuino e svoltando a sinistra in Via Margutta.",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "5 min",
+            "metro": "non necessaria",
+            "distanza_km": 0.4
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Il salotto bohémien a pranzo",
+              "brano_completo": "Parlami di me",
+              "compositore": "Nino Rota",
+              "durata_sec": 180,
+              "tonalita": "Sol maggiore (con influenze jazzistiche)",
+              "descrizione_musicale": "Un brano dal sapore lounge e swing che cattura alla perfezione lo spirito frizzante e mondano degli anni '60. Ritmi leggeri, fiati suadenti e un pianoforte elegante creano un'atmosfera sofisticata ma informale. È l'essenza sonora della 'Dolce Vita', ideale per accompagnare incontri tra intellettuali, pittori e cineasti.",
+              "strumenti_protagonisti": ["pianoforte", "contrabbasso", "batteria con spazzole", "tromba con sordina"],
+              "carattere": "Elegante, mondano, vivace, bohémien",
+              "spotify_url": "http://googleusercontent.com/spotify.com/rota-parlami-di-me",
+              "youtube_url": "https://www.youtube.com/watch?v=DLswM1Ug7zk&list=RDDLswM1Ug7zk&start_radio=1",
+              "note_ascolto": "Da ascoltare non appena ci si accomoda al tavolo dell'Osteria Margutta. Lascia che il ritmo jazzistico si mescoli al tintinnio dei calici e alle chiacchiere del locale, immaginando di pranzare accanto a Fellini e Mastroianni."
+            },
+            "letteratura": {
+              "citazione": "A via Margutta si respirava un'aria di paese. Era un rifugio, una stradina silenziosa dove io e Giulietta potevamo chiudere fuori il clamore di Roma e del cinema.",
+              "autore": "Federico Fellini",
+              "opera": "Interviste e memorie",
+              "anno": 1987,
+              "contesto": "Fellini descrive l'atmosfera intima e protettiva della celebre 'via degli artisti', dove visse per decenni al civico 110 condividendo la quotidianità con la moglie Giulietta Masina."
+            },
+            "atmosfera": {
+              "momento": "pranzo",
+              "luce": "calda e brillante, dolcemente filtrata dall'ombra dei fitti rampicanti d'edera e dai balconi fioriti",
+              "suoni_ambiente": [
+                "tintinnio festoso di posate e calici di vino dai tavoli dell'osteria",
+                "brusio conviviale, risate e aneddoti che si mescolano ai profumi della cucina romana",
+                "eco rilassato dei passi sui sampietrini del vicolo pedonale"
+              ],
+              "temperatura_stimata": "22-26°C",
+              "affollamento": "moderato/alto (clientela locale, artisti e turisti in cerca di un rifugio tranquillo per il pranzo)",
+              "consiglio_fotografico": "Sfruttare la luce naturale che filtra tra i palazzi per catturare i pittoreschi cortili interni e le facciate ricoperte di edera. All'interno dell'osteria, concentrarsi sui dettagli rustici e sui piatti fumanti della tradizione romana.",
+              "emozione_target": "Intimità, nostalgia, calore conviviale"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "Pittoresco romano / Architettura spontanea",
+              "artisti": "Sviluppo urbano spontaneo (botteghe, fienili e studi d'artista)",
+              "anno_costruzione": "Sviluppo principale dal XVII secolo",
+              "committente": "Papa Paolo III (che nel '500 concesse esenzioni fiscali per attirare gli artisti in questa via)",
+              "materiali": "Sampietrini, intonaci color ocra e rosso pompeiano, legno antico e ferro battuto",
+              "elementi": "Cortili segreti, gallerie d'arte, fontanelle storiche (come la Fontana delle Arti) e fitti rampicanti.",
+              "descrizione": "Una caratteristica strada acciottolata, nata come retrobottega dei palazzi nobiliari e divenuta nei secoli la 'Montmartre romana'. L'Osteria Margutta riflette perfettamente questa eredità estetica, con i suoi interni caldi, le travi a vista e le pareti adornate da quadri e bozzetti, offrendo un vero e proprio set cinematografico naturale."
+            }
+          },
+          "storia": "Originariamente un modesto viottolo sul retro dei palazzi nobiliari, Via Margutta si è trasformata nei secoli nel fulcro della vita artistica romana. Negli anni '50 e '60, nel pieno fiorire della 'Dolce Vita', le sue botteghe e i suoi ristoranti, come la storica Osteria Margutta, divennero il rifugio prediletto e il salotto culinario di cineasti, intellettuali e pittori.",
+          "curiosita": "Federico Fellini e Giulietta Masina vissero per decenni proprio in questa strada, al civico 110. Tra i tavoli della via aleggia ancora lo spirito bohémien di un tempo, quando i giovani pittori squattrinati spesso pagavano il conto del pranzo lasciando in dono agli osti i loro quadri e bozzetti, che ancora oggi adornano le pareti dei locali.",
+          "metadata": {
+            "accessibilita": "Strada pedonale pubblica (sempre accessibile); Osteria con ingresso a piano strada (fortemente consigliata la prenotazione)",
+            "orari_standard": "Via Margutta: 24/7; Osteria Margutta: indicativamente 12:30-15:00 per il pranzo",
+            "servizi": ["gallerie d'arte", "botteghe artigiane", "servizi igienici (nel locale)"]
+          }
+        },
+        {
+          "numero": 3,
+          "poi_id": "trevi_fontana",
+          "orario_consigliato": "15:00",
+          "immagine_url": "fontana_trevi.jpg",
+          "momento_giornata": "primo pomeriggio",
+          "durata_visita_min": 90,
+          "coordinate": [41.9009, 12.4833],
+          "nome": "Fontana di Trevi",
+          "descrizione_breve": "Capolavoro dell'arte barocca e simbolo de La dolce vita, la Fontana di Trevi fu teatro di gelide riprese: la celebre scena del bagno notturno tra Anita Ekberg e Marcello Mastroianni ha reso il monumento un’icona mondiale.",
+          "indicazioni_arrivo": "Da Via Margutta: 15 min a piedi (1,1 km) passando per Piazza di Spagna.",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "15 min",
+            "distanza_km": 1.1
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Titoli / Main Theme",
+              "brano_completo": "La Dolce Vita (Colonna Sonora Originale)",
+              "compositore": "Nino Rota",
+              "durata_sec": 194,
+              "tonalita": "Fa maggiore",
+              "descrizione_musicale": "Un brano inconfondibile che mescola ritmi da marcia circense, jazz e musica orchestrale. Conduce l'ascoltatore in un vortice di emozioni contrastanti: è al contempo spensierato e malinconico, frivolo e sognante. La melodia principale cattura perfettamente l'essenza della Roma mondana, vivace e decadente descritta dal regista, rendendo l'atmosfera immediatamente felliniana.",
+              "citazioni_famose": "Legato all'iconica scena del bagno notturno nella Fontana di Trevi di Anita Ekberg e Marcello Mastroianni.",
+              "carattere": "Elegante, nostalgico, onirico",
+              "spotify_url": "https://open.spotify.com/search/Nino%20Rota%20La%20Dolce%20Vita",
+              "youtube_url": "https://youtu.be/u9rmyYVt3-s?si=Ki-4Ksom0gZg4j7E",
+              "note_ascolto": "Ideale da ascoltare passeggiando o stando fermi in mezzo alla folla. Il ritmo da 'passerella' trasformerà il viavai dei turisti attorno alla fontana in una vera e propria coreografia a cielo aperto."
+            },
+            "letteratura": {
+              "citazione": "Trevi non è una fontana: è un teatro, un poema, un miracolo barocco dove l'acqua diventa architettura e l'architettura diventa sogno.",
+              "autore": "Federico Fellini",
+              "opera": "Intervista su La Dolce Vita",
+              "anno": 1960,
+              "contesto": "Il regista riflette sulla natura scenografica di Roma, descrivendo il monumento come un palcoscenico naturale perfetto per dare vita alle sue visioni cinematografiche."
+            },
+            "cinema": {
+              "film": "C'eravamo tanto amati",
+              "regista": "Ettore Scola",
+              "anno": 1974,
+              "scena": "Il set sul set",
+              "descrizione": "In un geniale omaggio al cinema italiano, i protagonisti si imbattono casualmente nel vero set de 'La Dolce Vita' alla Fontana di Trevi. Federico Fellini e Marcello Mastroianni compaiono nel film interpretando loro stessi, impegnati a girare proprio l'iconica scena del bagno notturno."
+            },
+            "atmosfera": {
+              "momento": "pomeriggio",
+              "luce": "calda e laterale, le ombre iniziano ad allungarsi esaltando la tridimensionalità e i volumi del marmo travertino",
+              "suoni_ambiente": [
+                "scroscio potente e continuo dell'acqua",
+                "brusio vivace ed energico dei turisti",
+                "musica degli artisti di strada",
+                "tintinnio delle monete lanciate nella vasca"
+              ],
+              "temperatura_stimata": "23-25°C",
+              "affollamento": "molto alto (picco turistico)",
+              "consiglio_fotografico": "Sfruttare la luce radente per immortalare i profondi chiaroscuri sulle statue di Oceano e dei cavalli marini. Usare la modalità ritratto o tempi di esposizione più lunghi (appoggiando il telefono) per sfocare creativamente la folla.",
+              "emozione_target": "Ammirazione, vivacità, senso di grandezza teatrale"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "Barocco Tardo",
+              "architetto": "Nicola Salvi",
+              "scultori": ["Pietro Bracci (Nettuno)", "Filippo della Valle"],
+              "anno_costruzione": "1732-1762",
+              "committente": "Papa Clemente XII",
+              "dimensioni": "26m altezza x 49m larghezza",
+              "acqua_fonte": "Acquedotto Acqua Vergine (19 a.C.)",
+              "descrizione": "Una scenografica scogliera di travertino che sembra erompere dalla facciata di Palazzo Poli, dominata dalla figura colossale di Oceano che guida un cocchio a conchiglia tra cavalli marini agitati e placidi, metafora dei temperamenti mutevoli del mare."
+            }
+          },
+          "storia": "La fontana sorge sul punto terminale dell'Acquedotto dell'Acqua Vergine, costruito da Agrippa nel 19 a.C. Il progetto fu vinto da Nicola Salvi nel 1732 dopo un concorso voluto da Papa Clemente XII in cui superò architetti illustri come Ferdinando Fuga e Luigi Vanvitelli. Quasi un secolo prima, anche Gian Lorenzo Bernini aveva abbozzato un progetto per la fontana, poi interrotto per mancanza di fondi.",
+          "curiosita": "Ogni anno vengono gettate monete per circa 1,5 milioni di euro, devolute alla Caritas. Sulla parte destra della scogliera spicca un grande vaso ornamentale detto 'Asso di Coppe': la leggenda narra che Salvi lo fece posizionare proprio lì per impallare la visuale a un barbiere che criticava continuamente i suoi lavori.",
+          "leggende": [
+            "Lanciare 1 moneta (rigorosamente di spalle, con la mano destra sulla spalla sinistra): garantisce il ritorno a Roma",
+            "Lanciare 2 monete: troverai l'amore",
+            "Lanciare 3 monete: assicura che il matrimonio avverrà in tempi brevi"
+          ],
+          "metadata": {
+            "accessibilita": "A pagamento (2€ per i turisti) per scendere nell'area inferiore della vasca. La visione dalla piazza superiore resta gratuita, così come l'accesso alla vasca per i residenti a Roma, minori di 6 anni e persone con disabilità.",
+            "orari_standard": "09:00 - 21:00 (per l'accesso ravvicinato alla vasca con biglietto), 24/7 (per l'osservazione dalla piazza superiore a libero accesso)",
+            "servizi": ["gelaterie famose", "ristoranti", "negozi di souvenir"],
+            "warning": "L'area della vasca è ora contingentata (max 400 persone), ma prestare comunque molta attenzione ai borseggiatori nella piazza superiore, che rimane sempre estremamente affollata."
+          }
+        },
+        {
+          "numero": 4,
+          "poi_id": "via_vittorio_veneto",
+          "orario_consigliato": "17:00",
+          "immagine_url": "vittorio_veneto.jpg",
+          "momento_giornata": "tramonto",
+          "durata_visita_min": 120,
+          "coordinate": [41.9067 , 12.4903],
+          "nome": "Via Vittorio Veneto",
+          "descrizione_breve": "Cuore della Dolce Vita anni '60, Via Veneto conquistò Fellini con la sua pendenza sinuosa da teatro a cielo aperto. I suoi ampi marciapiedi, l'architettura umbertina e gli storici caffè mondani offrivano la cornice perfetta per raccontare il lusso e la caccia ai divi.",
+          "indicazioni_arrivo": "Da Trevi: 14 min a piedi procedendo verso Via del Tritone fino a raggiungere Piazza Barberini, dove ha inizio Via Veneto.",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "14 min",
+            "metro_piedi": "Non consigliata (la distanza è breve ed è più veloce andare direttamente a piedi)",
+            "distanza_km": 0.95
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Tema Principale (Titoli di testa)",
+              "brano_completo": "La Dolce Vita (Original Motion Picture Soundtrack)",
+              "compositore": "Nino Rota",
+              "durata_sec": 177,
+              "tonalita": "Do maggiore (con variazioni jazzistiche)",
+              "descrizione_musicale": "Un mix travolgente di eleganza orchestrale e ritmi jazz/mambo. Il celebre tema di ottoni evoca immediatamente il glamour della Roma anni '60, mentre le sezioni d'archi più lente catturano la sottile malinconia dei personaggi felliniani. È una musica 'passerella', ritmata e mondana, che trasforma ogni passo in Via Veneto in una scena cinematografica.",
+              "carattere": "Sofisticato, mondano, iconico",
+              "citazioni_famose": "La colonna sonora che ha definito l'identità sonora dell'Italia nel mondo.",
+              "spotify_url": "http://googleusercontent.com/spotify.com/nino-rota-dolce-vita",
+              "youtube_url": "https://www.youtube.com/watch?v=9qcjHLuoSXY&list=RD9qcjHLuoSXY&start_radio=1",
+              "note_ascolto": "Perfetta da ascoltare camminando con passo deciso tra Piazza Barberini e Porta Pinciana. La musica si sposa perfettamente con l'accendersi dei lampioni."
+            },
+            "letteratura": {
+              "citazione": "Via Veneto è l'unica via d'Italia dove si può stare seduti a vedere il mondo che passa senza avere l'impressione di perdere tempo.",
+              "autore": "Ennio Flaiano",
+              "opera": "Diario notturno",
+              "anno": 1956,
+              "contesto": "Flaiano, lo sceneggiatore che definì l'estetica della Dolce Vita, descrive la via come il centro gravitazionale della cultura e della mondanità europea."
+            },
+            "atmosfera": {
+              "momento": "tramonto",
+              "luce": "calda dei lampioni umbertini, blu elettrico del cielo che imbrunisce, insegne al neon",
+              "suoni_ambiente": [
+                "brusio vivace dei tavolini all'aperto",
+                "tintinnio di ghiaccio nei bicchieri da cocktail",
+                "passi ritmati sui larghi marciapiedi",
+                "un eco lontano di jazz proveniente dai locali"
+              ],
+              "temperatura_stimata": "18-22°C",
+              "affollamento": "medio-alto (vivacità elegante, movimento per l'ora dell'aperitivo)",
+              "vista_panoramica": "Prospettiva urbana verso Porta Pinciana e i pini secolari di Villa Borghese",
+              "consiglio_fotografico": "Blue hour: cattura il contrasto tra il cielo blu profondo e l'oro dei lampioni. Ottimo per scatti 'street' ai tavolini storici o scie luminose delle auto sulla pendenza della via.",
+              "emozione_target": "Glamour, ebbrezza mondana, nostalgia cinematografica"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "Stile Umbertino / Eclettismo / Liberty",
+              "architetto": "Gaetano Koch (Palazzo Margherita), Marcello Piacentini",
+              "anno_costruzione": "1887 - 1920 (inaugurata dopo l'Unità d'Italia)",
+              "committente": "Famiglia Boncompagni Ludovisi e Comune di Roma",
+              "descrizione": "Nata per essere il viale dell'aristocrazia sabauda, Via Veneto è un trionfo di facciate monumentali, balconi in ferro battuto e hotel di lusso che fondono rigore piemontese e opulenza romana.",
+              "artisti_ospitati": ["Federico Fellini", "Marcello Mastroianni", "Anita Ekberg", "Ennio Flaiano", "Frank Sinatra"]
+            }
+          },
+          "storia": "Tracciata a fine '800 sui terreni della scomparsa Villa Ludovisi, Via Veneto divenne negli anni '50 e '60 l'ombelico del mondo. Durante l'epoca della 'Hollywood sul Tevere', i suoi hotel di lusso e i caffè eleganti ospitavano i più grandi divi del cinema internazionale, da Liz Taylor a Richard Burton, definendo lo stile di un'intera epoca.",
+          "curiosita": "Il termine 'paparazzo' è nato qui: Fellini lo trasse dal cognome di un fotografo nel suo film. Inoltre, il paradosso più celebre riguarda la scenografia: Fellini, non soddisfatto della pendenza reale della via e volendo il controllo totale sulle luci, fece ricostruire 80 metri di Via Veneto nel leggendario Teatro 5 di Cinecittà.",
+          "connessione_fellini": "Via Veneto rappresenta per Fellini la 'città palcoscenico'. Non è solo una strada, ma un'invenzione poetica dove la realtà romana si mescola alla finzione cinematografica. Camminarvi al tramonto significa entrare fisicamente nell'immaginario del Maestro, tra nostalgia e glamour.",
+          "metadata": {
+            "accessibilita": "Via pubblica ad accesso libero e gratuito",
+            "orari_standard": "Sempre accessibile; locali storici aperti fino a tarda notte",
+            "orari_speciali_tramonto": "18:30 - 20:00 (momento in cui si accendono le luci e inizia la vita notturna)",
+            "servizi": ["hotel di lusso", "caffè storici", "ristoranti", "parcheggio sotterraneo (Villa Borghese)"]
+          }
+        }
+      ],
+      "mappa_percorso": {
+        "polyline_encoded": "esempio_encoded_string",
+        "colore_percorso": "#e74c3c",
+        "stile_linea": "dashed"
+      },
+      "consigli_pratici": [
+        "Portare bottiglia d'acqua riutilizzabile (fontanelle romane lungo il percorso)",
+        "Scarpe comode per il percorso a piedi tra le tappe del centro",
+        "Cappello e crema solare per mezzogiorno",
+        "Cuffie per ascoltare le musiche di Nino Rota durante il tragitto",
+        "Prenotare in anticipo il pranzo all'Osteria Margutta",
+        "Portare un taccuino per schizzi veloci come faceva Fellini al Caffè Canova"
+      ],
+      "migliore_periodo_anno": "Marzo-Maggio o Settembre-Ottobre (luce ideale per l'atmosfera onirica e il crepuscolo)",
+      "sconsigliato": ["Piena estate (troppo caldo a mezzogiorno)", "Gennaio-Febbraio (tramonto troppo presto)"],
+      "cosa_portare": [
+        "Smartphone con app mappe",
+        "Cuffie/auricolari",
+        "Bottiglia acqua",
+        "Cappello",
+        "Crema solare",
+        "Taccuino e matita",
+        "Batteria portatile"
+      ]
+    }
+  ]
+}
